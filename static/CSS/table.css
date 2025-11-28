@@ -1,0 +1,87 @@
+  *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+  table {
+         width: 70%;                
+         margin: 20px auto;         
+         border-collapse: collapse;
+         font-family: Arial, sans-serif;
+         font-size: 16px;
+         border: none;
+         border-radius: 20px;       
+         box-shadow: 0 0 10px rgba(0,0,0,0.1);
+     }
+     
+     th {
+         background-color: #007bff;
+         color: white;
+         padding: 12px;
+         text-align: left;
+     }
+     
+     td {
+         padding: 12px;
+         border-bottom: 1px solid #ddd;
+     }
+     
+     
+     tr:nth-child(odd){
+         background-color: #f9f9f9;
+     }
+     
+     
+    tr:hover {
+              background-color: #e8f2ff;
+              cursor: pointer;
+     }
+     .btn3 {
+    padding: 10px 20px;
+    border: none;
+    background-color: #007bff;
+    color: white;
+    font-size: 16px;
+    border-radius: 8px;           
+    cursor: pointer;
+    text-decoration: none;
+   
+}
+
+.btn3:hover {
+    background-color: #0056b3;
+}
+h3{
+    text-align: center;
+    font-size: 1.5rem;
+}
+ .btn1 {
+    padding: 8px 16px;
+    border: none;
+    background-color: lightgreen;
+    color: white;
+    font-size: 15px;
+    border-radius: 5px;           
+    cursor: pointer;
+    text-decoration: none;
+   
+}
+
+.btn1:hover {
+    background-color: green;
+}
+.btn2 {
+    padding: 8px 16px;
+    border: none;
+    background-color: lightcoral;
+    color: white;
+    font-size: 15px;
+    border-radius: 5px;           
+    cursor: pointer;
+    text-decoration: none;
+   
+}
+
+.btn2:hover {
+    background-color: red;
+}
